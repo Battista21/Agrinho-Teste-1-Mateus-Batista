@@ -1,0 +1,6 @@
+h1 {font-size: 500%;
+    color:purple;
+}
+h1{border-style: double;
+   border-color: black;
+    border-width: 7px;}
